@@ -13,6 +13,11 @@ Url: https://sourceforge.net/projects/slsnif/
 BuildRoot: %{_tmppath}/%{name}-%{version}-%{release}-buildroot
 
 
+BuildRequires:	autoconf
+BuildRequires:	automake
+BuildRequires:	libtool-base
+BuildRequires:	slibtool
+BuildRequires:	make
 %description
 A serial line sniffer
 

@@ -1,6 +1,6 @@
 %define name slsnif
 %define version 0.4.4
-%define release 8
+%define release 9
 
 Summary: A serial sniffer 
 Name: %{name}
